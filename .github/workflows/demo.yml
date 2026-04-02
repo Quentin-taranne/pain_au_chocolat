@@ -1,0 +1,21 @@
+name: Demo Action
+
+on:
+  push:
+  workflow_dispatch:
+
+jobs:
+  hello:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Dire bonjour
+        run: echo "Bonjour depuis GitHub Actions"
+
+      - name: Afficher la date
+        run: date
+
+      - name: Lister les fichiers
+        run: ls -la
